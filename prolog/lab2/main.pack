@@ -1,0 +1,13 @@
+#include @"main.ph"
+
+% privately used packages
+#include @"pfc\console\console.ph"
+#include @"pfc\fileSystem\fileSystem.ph"
+#include @"pfc\string\string.ph"
+
+% private interfaces
+
+% private classes
+
+% implementations
+#include @"main.pro"

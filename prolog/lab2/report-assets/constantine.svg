@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1580" viewBox="0 0 2400 1580"><rect width="2400" height="1580" fill="white"/><defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0 L10 4 L0 8 Z" fill="black"/></marker></defs><g fill="none" stroke="black" stroke-width="2.2">
+<polyline points="1000,150 275,300" marker-end="url(#arrow)"/>
+<polyline points="1090,150 1025,300" marker-end="url(#arrow)"/>
+<polyline points="1200,150 1845,300" marker-end="url(#arrow)"/>
+<polyline points="275,400 275,650"/>
+<polyline points="900,400 745,620"/>
+<polyline points="1150,400 1240,680" marker-end="url(#arrow)"/>
+<polyline points="990,400 990,1120 1070,1211"/>
+<polyline points="1670,400 1670,940" marker-end="url(#arrow)"/>
+<polyline points="2040,400 1960,620"/>
+<polyline points="1690,1040 1400,1209"/>
+<polyline points="550,260 700,220" marker-end="url(#arrow)"/>
+<circle cx="550" cy="260" r="8" fill="black"/>
+<text x="330" y="209.4" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="40">База загружена</text>
+<polyline points="1110,210 1050,270" marker-end="url(#arrow)"/>
+<circle cx="1110" cy="210" r="8" fill="white"/>
+<text x="820" y="259.4" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="40">Номер 1</text>
+<polyline points="220,600 220,490" marker-end="url(#arrow)"/>
+<circle cx="220" cy="600" r="8" fill="white"/>
+<text x="70" y="514.4" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="40">Файл</text>
+<text x="70" y="561.4" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="40">базы</text>
+<polyline points="700,580 800,440" marker-end="url(#arrow)"/>
+<circle cx="700" cy="580" r="8" fill="white"/>
+<text x="530" y="484.4" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="40">Номер,</text>
+<text x="530" y="531.4" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="40">текст</text>
+<polyline points="1310,600 1240,460" marker-end="url(#arrow)"/>
+<circle cx="1310" cy="600" r="8" fill="black"/>
+<text x="1370" y="514.4" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="40">Ответ</text>
+<text x="1370" y="561.4" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="40">1/0</text>
+<polyline points="930,880 930,980" marker-end="url(#arrow)"/>
+<circle cx="930" cy="880" r="8" fill="white"/>
+<text x="730" y="919.4" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="40">Номер,</text>
+<text x="730" y="966.4" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="40">ответ</text>
+<polyline points="2100,585 2060,470" marker-end="url(#arrow)"/>
+<circle cx="2100" cy="585" r="8" fill="white"/>
+<text x="2160" y="514.4" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="40">Номер,</text>
+<text x="2160" y="561.4" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="40">текст</text>
+<polyline points="1740,900 1740,790" marker-end="url(#arrow)"/>
+<circle cx="1740" cy="900" r="8" fill="black"/>
+<text x="1770" y="814.4" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="40">Признак</text>
+<text x="1770" y="861.4" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="40">истинности</text>
+<polyline points="1520,1170 1600,1085" marker-end="url(#arrow)"/>
+<circle cx="1520" cy="1170" r="8" fill="white"/>
+<text x="1640" y="1139.4" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="40">Номер,</text>
+<text x="1640" y="1186.4" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="40">ответ</text>
+<rect x="880" y="50" width="400" height="100"/>
+<text x="1080" y="110.34" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="44">run</text>
+<rect x="100" y="300" width="350" height="100"/>
+<text x="275" y="360.34" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="44">load</text>
+<rect x="850" y="300" width="350" height="100"/>
+<text x="1025" y="360.34" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="44">ask</text>
+<rect x="1620" y="300" width="450" height="100"/>
+<text x="1845" y="360.34" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="44">showResults</text>
+<ellipse cx="275" cy="715" rx="205" ry="65"/>
+<text x="275" y="725.34" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="44">dbfile.txt</text>
+<ellipse cx="735" cy="685" rx="215" ry="65"/>
+<text x="735" y="669.84" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="44">symptom(integer,</text>
+<text x="735" y="720.84" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="44">string)</text>
+<rect x="1040" y="680" width="400" height="100"/>
+<text x="1240" y="740.34" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="44">readAnswer</text>
+<ellipse cx="1960" cy="690" rx="210" ry="70"/>
+<text x="1960" y="674.84" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="44">conclusion</text>
+<text x="1960" y="725.84" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="44">(integer, string)</text>
+<rect x="1550" y="940" width="400" height="100"/>
+<text x="1750" y="1000.34" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="44">has</text>
+<ellipse cx="1245" cy="1275" rx="335" ry="75"/>
+<text x="1245" y="1285.34" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="44">answer(integer, integer)</text>
+<path d="M1200 325 C1290 315 1290 395 1200 385" marker-end="url(#arrow)"/>
+<text x="1295" y="372.84" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="44">R!</text>
+<path d="M1440 705 C1530 695 1530 775 1440 765" marker-end="url(#arrow)"/>
+<text x="1535" y="752.84" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="44">R</text>
+<path d="M1950 965 C2040 955 2040 1035 1950 1025" marker-end="url(#arrow)"/>
+<text x="2045" y="1012.84" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="44">R!</text>
+<path d="M2070 325 C2160 315 2160 395 2070 385" marker-end="url(#arrow)"/>
+<text x="2165" y="372.84" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="44">B</text>
+<text x="70" y="1414.4" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="40">○ — данные; ● — управляющий признак.</text>
+<text x="70" y="1474.4" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="40">R — рекурсия; ! — отсечение;</text>
+<text x="70" y="1534.4" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="40">B — перебор заключений.</text>
+</g></svg>
